@@ -95,7 +95,7 @@ export default {
             case 2:
             case 22:
                 venue = "雨林・神殿前";
-                candleNum = "⚫光のかけら x200";
+                candleNum = "⚪光のかけら x200";
                 cardImage = "https://jackylaughs.github.io/SkyShardTime/images/HF_boneyard.webp";
                 break;
             case 3:
@@ -107,7 +107,7 @@ export default {
             case 4:
             case 24:
                 venue = "捨てられた地・最初のエリア";
-                candleNum = "⚫光のかけら x200";
+                candleNum = "⚪光のかけら x200";
                 cardImage = "https://jackylaughs.github.io/SkyShardTime/images/GW_outer.webp";
                 break;
             case 5:
@@ -120,7 +120,7 @@ export default {
             case 6:
             case 26:
                 venue = "草原・神殿前";
-                candleNum = "⚫光のかけら x200";
+                candleNum = "⚪光のかけら x200";
                 cardImage = "https://jackylaughs.github.io/SkyShardTime/images/DP_temple.webp";
                 break;
             case 7:
@@ -132,7 +132,7 @@ export default {
             case 18:
             case 28:
                 venue = "峡谷・スケートリンク";
-                candleNum = "⚫光のかけら x200";
+                candleNum = "⚪光のかけら x200";
                 cardImage = "https://jackylaughs.github.io/SkyShardTime/images/VT_icerink.webp";
                 break;
             case 9:
@@ -144,7 +144,7 @@ export default {
             case 20:
             case 30:
                 venue = "書庫・星月夜（バラの先）";
-                candleNum = "⚫光のかけら x200";
+                candleNum = "⚪光のかけら x200";
                 cardImage = "https://jackylaughs.github.io/SkyShardTime/images/VK_desert.webp";
                 break;
             case 11:
@@ -154,17 +154,17 @@ export default {
                 break;
             case 12:
                 venue = "雨林・小川";
-                candleNum = "⚫光のかけら x200";
+                candleNum = "⚪光のかけら x200";
                 cardImage = "https://jackylaughs.github.io/SkyShardTime/images/HF_brook.webp";
                 break;
             case 14:
                 venue = "捨てられた地・戦場";
-                candleNum = "⚫光のかけら x200";
+                candleNum = "⚪光のかけら x200";
                 cardImage = "https://jackylaughs.github.io/SkyShardTime/images/GW_battlefield.webp";
                 break;
             case 16:
                 venue = "草原・蝶々の住処";
-                candleNum = "⚫光のかけら x200";
+                candleNum = "⚪光のかけら x200";
                 cardImage = "https://jackylaughs.github.io/SkyShardTime/images/DP_butterfly.webp";
                 break;
             case 17:
