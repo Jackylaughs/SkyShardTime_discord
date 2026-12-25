@@ -201,36 +201,72 @@ export default {
 
         // カードの表示
 
-        let cardDesc; // カードの説明文
+        let cardTitle; // カードのタイトル
         let cardColor; // カード左端の色
-        let cardTimeTitle; // カードの次の時間のタイトル
         let cardTime; // カードの次の時間
+        let fields; // カードのフィールド全体
 
-        if (eventType === "開催なし") {
+        if (eventType === "開催なし") { // 開催なし
             if (nowTime !== "00:00") return;
+            cardTitle = "今日の噴出はありません";
+            cardColor = 0x212121;
         } else {
-            if (startTime.includes(nowTime)) {
-                cardDesc = "破片の噴出が始まりました！";
+            if (eventType === "赤A" || eventType === "赤B" || eventType === "赤C") {
+                cardColor = 0xFF5C5C;
+            } else if (eventType === "黒A" || eventType === "黒B") {
+                cardColor = 0xc0c0c0;
+            }
 
-                if (eventType === "赤A" || eventType === "赤B" || eventType === "赤C") {
-                    cardColor = 0xFF5C5C;
-                } else if (eventType === "黒A" || eventType === "黒B") {
-                    cardColor = 0x999999;
-                }
+            if (startTime.includes(nowTime)) { // 開始時間
+                cardTitle = "破片の噴出が始まりました！";
 
-                cardTimeTitle = "終了時間";
                 const index = startTime.indexOf(nowTime);
                 cardTime = toDiscordTime(endTime[index]);
-            } else if (endTime.includes(nowTime)) {
-                cardDesc = "破片の噴出が終わりました";
-                cardColor = 0x212121;
-                cardTimeTitle = "次の噴出の開始時間";
+
+                fields = [
+                    {
+                        "name": "種類",
+                        "value": `${candleNum}`,
+                        "inline": false
+                    },
+                    {
+                        "name": "場所",
+                        "value": `${venue}`,
+                        "inline": false
+                    },
+                    {
+                        "name": "終了時間",
+                        "value": `${cardTime}`,
+                        "inline": false
+                    }
+                ]
+            } else if (endTime.includes(nowTime)) { // 終了時間
                 const index = endTime.indexOf(nowTime);
 
-                if (startTime[index + 1] === undefined) {
-                    cardTime = "今日の噴出は終了しました";
-                } else {
+                if (startTime[index + 1] === undefined) { // 今日の噴出がすべて終了
+                    cardColor = 0x212121;
+                    cardTitle = "今日の噴出は終了しました";
+                    fields = [];
+                } else { // 今日の噴出がまだある
+                    cardTitle = "破片の噴出が終わりました";
                     cardTime = toDiscordTime(startTime[index + 1]);
+                    fields = [
+                        {
+                            "name": "種類",
+                            "value": `${candleNum}`,
+                            "inline": false
+                        },
+                        {
+                            "name": "場所",
+                            "value": `${venue}`,
+                            "inline": false
+                        },
+                        {
+                            "name": "次の噴出時間",
+                            "value": `${cardTime}`,
+                            "inline": false
+                        }
+                    ]
                 }
             } else {
                 return;
@@ -245,17 +281,12 @@ export default {
 
         let card;
 
-        if (eventType !== "開催なし") {
+        if (eventType !== "開催なし" && fields.length > 0) {
             card = {
                 "embeds": [
                     {
-                        "title": "闇の破片の時間",
-                        "description": `${cardDesc}`,
+                        "title": `${cardTitle}`,
                         "color": cardColor,
-                        "author": {
-                            "name": "闇の破片お知らせ君",
-                            "icon_url": "https://jackylaughs.github.io/SkyShardTime/favicon.png"
-                        },
                         "image": {
                             "url": `${cardImage}`
                         },
@@ -264,23 +295,7 @@ export default {
                             "icon_url": "https://jackylaughs.github.io/SkyShardTime/favicon.png"
                         },
                         "timestamp": `${cardDate}`,
-                        "fields": [
-                            {
-                                "name": "種類",
-                                "value": `${candleNum}`,
-                                "inline": false
-                            },
-                            {
-                                "name": "場所",
-                                "value": `${venue}`,
-                                "inline": false
-                            },
-                            {
-                                "name": `${cardTimeTitle}`,
-                                "value": `${cardTime}`,
-                                "inline": false
-                            }
-                        ]
+                        "fields": fields
                     }
                 ]
             };
@@ -288,13 +303,8 @@ export default {
             card = {
                 "embeds": [
                     {
-                        "title": "闇の破片の時間",
-                        "description": "今日の噴出はありません",
-                        "color": 0x212121,
-                        "author": {
-                            "name": "闇の破片お知らせ君",
-                            "icon_url": "https://jackylaughs.github.io/SkyShardTime/favicon.png"
-                        },
+                        "title": `${cardTitle}`,
+                        "color": cardColor,
                         "footer": {
                             "text": "闇の破片お知らせ君",
                             "icon_url": "https://jackylaughs.github.io/SkyShardTime/favicon.png"
