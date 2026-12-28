@@ -1,5 +1,8 @@
 {
     "name": "sky-shardtime",
     "main": "worker.js",
-    "compatibility_date": "2026-12-25" 
+    "compatibility_date": "2026-12-25",
+    "assets": {
+        "directory": "./images"
+    }
 }

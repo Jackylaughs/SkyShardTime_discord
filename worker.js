@@ -57,112 +57,112 @@ function getInfo(day, weekday, isSummerTime) {
         case 31:
             venue = "草原・洞窟";
             candleNum = "🔴星のキャンドル2本";
-            cardImage = "https://jackylaughs.github.io/SkyShardTime/images/DP_cave.webp";
+            cardImage = "https://sky-shardtime.jackylaughs.workers.dev/DP_cave.webp";
             break;
         case 2:
         case 22:
             venue = "雨林・神殿前";
             candleNum = "⚪光のかけら x200";
-            cardImage = "https://jackylaughs.github.io/SkyShardTime/images/HF_boneyard.webp";
+            cardImage = "https://sky-shardtime.jackylaughs.workers.dev/HF_boneyard.webp";
             break;
         case 3:
         case 13:
             venue = "峡谷・夢見";
             candleNum = "🔴星のキャンドル2.5本";
-            cardImage = "https://jackylaughs.github.io/SkyShardTime/images/VT_dream.webp";
+            cardImage = "https://sky-shardtime.jackylaughs.workers.dev/VT_dream.webp";
             break;
         case 4:
         case 24:
             venue = "捨てられた地・最初のエリア";
             candleNum = "⚪光のかけら x200";
-            cardImage = "https://jackylaughs.github.io/SkyShardTime/images/GW_outer.webp";
+            cardImage = "https://sky-shardtime.jackylaughs.workers.dev/GW_outer.webp";
             break;
         case 5:
         case 15:
         case 25:
             venue = "書庫・星月夜（海月の入り江）";
             candleNum = "🔴星のキャンドル3.5本";
-            cardImage = "https://jackylaughs.github.io/SkyShardTime/images/VK_jellyfish.webp";
+            cardImage = "https://sky-shardtime.jackylaughs.workers.dev/VK_jellyfish.webp";
             break;
         case 6:
         case 26:
             venue = "草原・神殿前";
             candleNum = "⚪光のかけら x200";
-            cardImage = "https://jackylaughs.github.io/SkyShardTime/images/DP_temple.webp";
+            cardImage = "https://sky-shardtime.jackylaughs.workers.dev/DP_temple.webp";
             break;
         case 7:
             venue = "雨林・神殿奥";
             candleNum = "🔴星のキャンドル2.5本";
-            cardImage = "https://jackylaughs.github.io/SkyShardTime/images/HF_temple.webp";
+            cardImage = "https://sky-shardtime.jackylaughs.workers.dev/HF_temple.webp";
             break;
         case 8:
         case 18:
         case 28:
             venue = "峡谷・スケートリンク";
             candleNum = "⚪光のかけら x200";
-            cardImage = "https://jackylaughs.github.io/SkyShardTime/images/VT_icerink.webp";
+            cardImage = "https://sky-shardtime.jackylaughs.workers.dev/VT_icerink.webp";
             break;
         case 9:
             venue = "捨てられた地・座礁船";
             candleNum = "🔴星のキャンドル2.5本";
-            cardImage = "https://jackylaughs.github.io/SkyShardTime/images/GW_crab.webp";
+            cardImage = "https://sky-shardtime.jackylaughs.workers.dev/GW_crab.webp";
             break;
         case 10:
         case 20:
         case 30:
             venue = "書庫・星月夜（バラの先）";
             candleNum = "⚪光のかけら x200";
-            cardImage = "https://jackylaughs.github.io/SkyShardTime/images/VK_desert.webp";
+            cardImage = "https://sky-shardtime.jackylaughs.workers.dev/VK_desert.webp";
             break;
         case 11:
             venue = "草原・楽園";
             candleNum = "🔴星のキャンドル2.5本";
-            cardImage = "https://jackylaughs.github.io/SkyShardTime/images/DP_sanctuary.webp";
+            cardImage = "https://sky-shardtime.jackylaughs.workers.dev/DP_sanctuary.webp";
             break;
         case 12:
             venue = "雨林・小川";
             candleNum = "⚪光のかけら x200";
-            cardImage = "https://jackylaughs.github.io/SkyShardTime/images/HF_brook.webp";
+            cardImage = "https://sky-shardtime.jackylaughs.workers.dev/HF_brook.webp";
             break;
         case 14:
             venue = "捨てられた地・戦場";
             candleNum = "⚪光のかけら x200";
-            cardImage = "https://jackylaughs.github.io/SkyShardTime/images/GW_battlefield.webp";
+            cardImage = "https://sky-shardtime.jackylaughs.workers.dev/GW_battlefield.webp";
             break;
         case 16:
             venue = "草原・蝶々の住処";
             candleNum = "⚪光のかけら x200";
-            cardImage = "https://jackylaughs.github.io/SkyShardTime/images/DP_butterfly.webp";
+            cardImage = "https://sky-shardtime.jackylaughs.workers.dev/DP_butterfly.webp";
             break;
         case 17:
             venue = "雨林・晴れ間";
             candleNum = "🔴星のキャンドル3.5本";
-            cardImage = "https://jackylaughs.github.io/SkyShardTime/images/HF_clearing.webp";
+            cardImage = "https://sky-shardtime.jackylaughs.workers.dev/HF_clearing.webp";
             break;
         case 19:
             venue = "捨てられた地・墓所";
             candleNum = "🔴星のキャンドル2本";
-            cardImage = "https://jackylaughs.github.io/SkyShardTime/images/GW_graveyard.webp";
+            cardImage = "https://sky-shardtime.jackylaughs.workers.dev/GW_graveyard.webp";
             break;
         case 21:
             venue = "草原・鳥の巣";
             candleNum = "🔴星のキャンドル2.5本";
-            cardImage = "https://jackylaughs.github.io/SkyShardTime/images/DP_birdnest.webp";
+            cardImage = "https://sky-shardtime.jackylaughs.workers.dev/DP_birdnest.webp";
             break;
         case 23:
             venue = "峡谷・隠者";
             candleNum = "🔴星のキャンドル3.5本";
-            cardImage = "https://jackylaughs.github.io/SkyShardTime/images/VT_hermit.webp";
+            cardImage = "https://sky-shardtime.jackylaughs.workers.dev/VT_hermit.webp";
             break;
         case 27:
             venue = "雨林・ツリーハウス";
             candleNum = "🔴星のキャンドル3.5本";
-            cardImage = "https://jackylaughs.github.io/SkyShardTime/images/HF_treehouse.webp";
+            cardImage = "https://sky-shardtime.jackylaughs.workers.dev/HF_treehouse.webp";
             break;
         case 29:
             venue = "捨てられた地・方舟";
             candleNum = "🔴星のキャンドル3.5本";
-            cardImage = "https://jackylaughs.github.io/SkyShardTime/images/GW_ark.webp";
+            cardImage = "https://sky-shardtime.jackylaughs.workers.dev/GW_ark.webp";
             break;
     }
 
