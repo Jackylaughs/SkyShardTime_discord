@@ -55,72 +55,72 @@ function getInfo(day, weekday, isSummerTime) {
     switch (day){
         case 1:
         case 31:
-            venue = "草原・洞窟";
+            venue = "草原・草原の洞窟";
             candleNum = "🔴星のキャンドル2本";
             cardImage = "https://sky-shardtime.jackylaughs.workers.dev/DP_cave.webp";
             break;
         case 2:
         case 22:
-            venue = "雨林・神殿前";
+            venue = "雨林・雨林の墓場";
             candleNum = "⚪光のかけら x200";
             cardImage = "https://sky-shardtime.jackylaughs.workers.dev/HF_boneyard.webp";
             break;
         case 3:
         case 13:
-            venue = "峡谷・夢見";
+            venue = "峡谷・夢見の町";
             candleNum = "🔴星のキャンドル2.5本";
             cardImage = "https://sky-shardtime.jackylaughs.workers.dev/VT_dream.webp";
             break;
         case 4:
         case 24:
-            venue = "捨てられた地・最初のエリア";
+            venue = "捨てられた地・外郭";
             candleNum = "⚪光のかけら x200";
             cardImage = "https://sky-shardtime.jackylaughs.workers.dev/GW_outer.webp";
             break;
         case 5:
         case 15:
         case 25:
-            venue = "書庫・星月夜（海月の入り江）";
+            venue = "書庫・星月夜の砂漠（海月の入り江）";
             candleNum = "🔴星のキャンドル3.5本";
             cardImage = "https://sky-shardtime.jackylaughs.workers.dev/VK_jellyfish.webp";
             break;
         case 6:
         case 26:
-            venue = "草原・神殿前";
+            venue = "草原・草原の村";
             candleNum = "⚪光のかけら x200";
             cardImage = "https://sky-shardtime.jackylaughs.workers.dev/DP_temple.webp";
             break;
         case 7:
-            venue = "雨林・神殿奥";
+            venue = "雨林・聖なる池";
             candleNum = "🔴星のキャンドル2.5本";
             cardImage = "https://sky-shardtime.jackylaughs.workers.dev/HF_temple.webp";
             break;
         case 8:
         case 18:
         case 28:
-            venue = "峡谷・スケートリンク";
+            venue = "峡谷・凍った湖";
             candleNum = "⚪光のかけら x200";
             cardImage = "https://sky-shardtime.jackylaughs.workers.dev/VT_icerink.webp";
             break;
         case 9:
-            venue = "捨てられた地・座礁船";
+            venue = "捨てられた地・蟹の沼地";
             candleNum = "🔴星のキャンドル2.5本";
             cardImage = "https://sky-shardtime.jackylaughs.workers.dev/GW_crab.webp";
             break;
         case 10:
         case 20:
         case 30:
-            venue = "書庫・星月夜（バラの先）";
+            venue = "書庫・星月夜の砂漠";
             candleNum = "⚪光のかけら x200";
             cardImage = "https://sky-shardtime.jackylaughs.workers.dev/VK_desert.webp";
             break;
         case 11:
-            venue = "草原・楽園";
+            venue = "草原・楽園の島々";
             candleNum = "🔴星のキャンドル2.5本";
             cardImage = "https://sky-shardtime.jackylaughs.workers.dev/DP_sanctuary.webp";
             break;
         case 12:
-            venue = "雨林・小川";
+            venue = "雨林・雨林の小川";
             candleNum = "⚪光のかけら x200";
             cardImage = "https://sky-shardtime.jackylaughs.workers.dev/HF_brook.webp";
             break;
@@ -135,7 +135,7 @@ function getInfo(day, weekday, isSummerTime) {
             cardImage = "https://sky-shardtime.jackylaughs.workers.dev/DP_butterfly.webp";
             break;
         case 17:
-            venue = "雨林・晴れ間";
+            venue = "雨林・高台広場";
             candleNum = "🔴星のキャンドル3.5本";
             cardImage = "https://sky-shardtime.jackylaughs.workers.dev/HF_clearing.webp";
             break;
@@ -150,7 +150,7 @@ function getInfo(day, weekday, isSummerTime) {
             cardImage = "https://sky-shardtime.jackylaughs.workers.dev/DP_birdnest.webp";
             break;
         case 23:
-            venue = "峡谷・隠者";
+            venue = "峡谷・隠者の峠";
             candleNum = "🔴星のキャンドル3.5本";
             cardImage = "https://sky-shardtime.jackylaughs.workers.dev/VT_hermit.webp";
             break;
@@ -160,7 +160,7 @@ function getInfo(day, weekday, isSummerTime) {
             cardImage = "https://sky-shardtime.jackylaughs.workers.dev/HF_treehouse.webp";
             break;
         case 29:
-            venue = "捨てられた地・方舟";
+            venue = "捨てられた地・忘れられた方舟";
             candleNum = "🔴星のキャンドル3.5本";
             cardImage = "https://sky-shardtime.jackylaughs.workers.dev/GW_ark.webp";
             break;
